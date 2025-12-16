@@ -1,0 +1,12 @@
+ollama
+numpy
+faiss-cpu
+sentence-transformers
+PyPDF2
+colorama
+fastapi
+uvicorn
+pydantic
+python-multipart
+beautifulsoup4
+requests 
